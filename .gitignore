@@ -15,3 +15,7 @@ hs_err_pid*.log
 # OS files
 .DS_Store
 Thumbs.db
+
+# Local docs / Word lock files
+README.docx
+~$*.docx
