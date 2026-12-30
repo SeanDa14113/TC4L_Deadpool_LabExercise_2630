@@ -1,3 +1,8 @@
+package view;
+
+import controller.ApplicationController;
+import controller.ReportController;
+import model.Student;
 import java.awt.BorderLayout;
 import javax.swing.*;
 

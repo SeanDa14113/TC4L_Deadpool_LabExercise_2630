@@ -1,3 +1,5 @@
+package model;
+
 public class Application {
     private final String id;
     private final Student student;

@@ -1,3 +1,12 @@
+package data;
+
+import controller.ApplicationController;
+import model.Application;
+import model.Company;
+import model.Opportunity;
+import model.Placement;
+import model.Student;
+
 // TEMPORARY test data. Replace with CsvLoader later.
 public class SampleData {
     public static void load() {

@@ -1,3 +1,5 @@
+package model;
+
 public class Opportunity {
     private final String id;
     private Company company;

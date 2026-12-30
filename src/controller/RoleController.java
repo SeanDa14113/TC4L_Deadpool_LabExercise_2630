@@ -1,3 +1,7 @@
+package controller;
+
+import data.DataStore;
+import model.User;
 import java.util.ArrayList;
 import java.util.List;
 import javax.swing.JPanel;

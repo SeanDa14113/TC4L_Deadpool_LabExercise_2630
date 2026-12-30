@@ -1,3 +1,5 @@
+package model;
+
 public class CancelledState implements ApplicationState {
     public void approve(Application a) { refuse(); }
     public void reject(Application a) { refuse(); }

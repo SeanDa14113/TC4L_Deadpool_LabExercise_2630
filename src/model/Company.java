@@ -1,3 +1,5 @@
+package model;
+
 public class Company {
     private final String id;
     private String name;

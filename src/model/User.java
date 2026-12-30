@@ -1,3 +1,5 @@
+package model;
+
 import javax.swing.JPanel;
 
 public abstract class User {

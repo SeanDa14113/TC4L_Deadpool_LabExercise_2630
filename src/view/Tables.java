@@ -1,3 +1,5 @@
+package view;
+
 import javax.swing.JTable;
 import javax.swing.table.DefaultTableModel;
 

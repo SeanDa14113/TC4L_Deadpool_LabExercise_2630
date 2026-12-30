@@ -1,3 +1,10 @@
+package data;
+
+import model.Application;
+import model.Company;
+import model.Opportunity;
+import model.Placement;
+import model.User;
 import java.util.ArrayList;
 import java.util.List;
 

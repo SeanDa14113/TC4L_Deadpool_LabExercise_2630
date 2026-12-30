@@ -1,3 +1,8 @@
+package view;
+
+import controller.RoleController;
+import data.SampleData;
+import model.User;
 import javax.swing.JFrame;
 import javax.swing.JPanel;
 import javax.swing.SwingUtilities;

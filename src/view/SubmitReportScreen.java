@@ -1,3 +1,9 @@
+package view;
+
+import controller.ReportController;
+import model.Placement;
+import model.Student;
+import model.WeeklyReport;
 import java.awt.BorderLayout;
 import java.awt.GridLayout;
 import java.util.List;

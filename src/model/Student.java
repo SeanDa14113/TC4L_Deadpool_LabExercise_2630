@@ -1,3 +1,6 @@
+package model;
+
+import view.StudentDashboard;
 import javax.swing.JPanel;
 
 public class Student extends User {

@@ -1,3 +1,9 @@
+package view;
+
+import controller.ApplicationController;
+import model.Application;
+import model.Opportunity;
+import model.Student;
 import java.awt.BorderLayout;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;

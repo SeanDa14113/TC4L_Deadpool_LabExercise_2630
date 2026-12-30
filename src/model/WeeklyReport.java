@@ -1,3 +1,5 @@
+package model;
+
 // TEMPORARY: Jack's class
 public class WeeklyReport {
     private final int weekNumber;
