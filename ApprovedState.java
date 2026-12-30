@@ -1,0 +1,10 @@
+public class ApprovedState implements ApplicationState {
+    public void approve(Application a) { refuse(); }
+    public void reject(Application a) { refuse(); }
+    public void cancel(Application a) { refuse(); }
+    public String getStatus() { return "Approved"; }
+
+    private void refuse() {
+        throw new IllegalStateException("Only a Pending application can be changed.");
+    }
+}
