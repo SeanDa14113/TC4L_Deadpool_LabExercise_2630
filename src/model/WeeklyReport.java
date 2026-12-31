@@ -1,6 +1,6 @@
 package model;
 
-// TEMPORARY: Jack's class
+// One weekly report. A revision keeps a link to the report it replaces.
 public class WeeklyReport {
     private final int weekNumber;
     private final String activitySummary;
@@ -21,7 +21,8 @@ public class WeeklyReport {
     public WeeklyReport getRevisionOf() { return revisionOf; }
 
     public void review(ReportStatus status, String feedback) {
+        if (status == null) throw new IllegalArgumentException("Select a review status.");
         this.status = status;
-        this.feedback = feedback;
+        this.feedback = feedback == null ? "" : feedback.trim();
     }
 }
