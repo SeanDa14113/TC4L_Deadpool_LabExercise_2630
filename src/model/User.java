@@ -1,7 +1,5 @@
 package model;
 
-import javax.swing.JPanel;
-
 public abstract class User {
     private final String id;
     private final String name;
@@ -19,6 +17,6 @@ public abstract class User {
         return name;
     }
 
-    // Each type of user returns its own dashboard
-    public abstract JPanel getDashboard();
+    // Each type of user names its own dashboard; MainFrame creates the screen
+    public abstract String getDashboardName();
 }
