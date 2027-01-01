@@ -2,8 +2,10 @@ package view;
 
 import controller.RoleController;
 import data.SampleData;
+import model.Student;
 import model.User;
 import javax.swing.JFrame;
+import javax.swing.JOptionPane;
 import javax.swing.JPanel;
 import javax.swing.SwingUtilities;
 
@@ -24,7 +26,19 @@ public class MainFrame extends JFrame {
     }
 
     public void showDashboard(User user) {
-        show(roleController.selectRole(user));
+        User selected = roleController.selectRole(user);
+        String name = selected.getDashboardName();
+        switch (name) {
+            case "StudentDashboard":
+                show(new StudentDashboard((Student) selected));
+                break;
+            case "CoordinatorDashboard":
+                show(new CoordinatorDashboard(selected));
+                break;
+            // Add the two supervisor dashboards here when they are written
+            default:
+                JOptionPane.showMessageDialog(this, name + " is not ready yet.");
+        }
     }
 
     private void show(JPanel panel) {
