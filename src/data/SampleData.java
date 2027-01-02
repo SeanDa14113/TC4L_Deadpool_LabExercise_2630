@@ -14,7 +14,7 @@ import model.ReportStatus;
 import model.Student;
 import model.WeeklyReport;
 
-// TEMPORARY test data. Replace with CsvLoader later.
+// Sample records for the demo, kept in memory and loaded when the app starts
 public class SampleData {
     public static void load() {
         DataStore store = DataStore.getInstance();
