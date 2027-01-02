@@ -23,11 +23,12 @@ public class DataStore {
         return instance;
     }
 
-    public List<User> getUsers() { return users; }
-    public List<Company> getCompanies() { return companies; }
-    public List<Opportunity> getOpportunities() { return opportunities; }
-    public List<Application> getApplications() { return applications; }
-    public List<Placement> getPlacements() { return placements; }
+    // Return read-only copies, so other classes must use the add methods
+    public List<User> getUsers() { return List.copyOf(users); }
+    public List<Company> getCompanies() { return List.copyOf(companies); }
+    public List<Opportunity> getOpportunities() { return List.copyOf(opportunities); }
+    public List<Application> getApplications() { return List.copyOf(applications); }
+    public List<Placement> getPlacements() { return List.copyOf(placements); }
 
     public void addUser(User u) { users.add(u); }
     public void addCompany(Company c) { companies.add(c); }
