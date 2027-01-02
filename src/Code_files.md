@@ -16,8 +16,7 @@
 | Folder | Files | Status |
 |---|---|---|
 | `src/model` | `AcademicSupervisor`, `CompanySupervisor`, `Coordinator` | To write |
-| `src/data` | `CsvLoader` (replaces `SampleData`) | To write |
-| `src/data` | `SampleData` | Temporary |
+| `src/data` | `SampleData` | Done |
 | `src/test` | `ApplicationTests` | To write |
 
 ## Ian: placement and coordinator
