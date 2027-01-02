@@ -2,6 +2,7 @@ package view;
 
 import controller.ReportController;
 import model.Placement;
+import model.ReportStatus;
 import model.Student;
 import model.WeeklyReport;
 import java.awt.BorderLayout;
@@ -53,8 +54,8 @@ public class SubmitReportScreen extends JPanel {
         add(top, BorderLayout.NORTH);
         add(new JScrollPane(table), BorderLayout.CENTER);
         add(form, BorderLayout.SOUTH);
-        placementBox.addActionListener(e -> refresh());
-        refresh();
+        placementBox.addActionListener(e -> showReports());
+        showReports();
     }
 
     public void showPlacements() {
@@ -83,7 +84,7 @@ public class SubmitReportScreen extends JPanel {
         try {
             controller.submitReport(student, selected(), weekNumber, summary.getText(), revisionOf);
             summary.setText("");
-            refresh();
+            showReports();
             JOptionPane.showMessageDialog(this, "Report submitted.");
         } catch (IllegalArgumentException | IllegalStateException ex) {
             JOptionPane.showMessageDialog(this, ex.getMessage());
@@ -94,12 +95,21 @@ public class SubmitReportScreen extends JPanel {
         return placements.get(placementBox.getSelectedIndex());
     }
 
-    private void refresh() {
+    public void showReports() {
         reports = controller.listStudentReports(student, selected());
         model.setRowCount(0);
         for (WeeklyReport r : reports) {
             model.addRow(new Object[] {r.getWeekNumber(), r.getActivitySummary(),
-                    r.getStatus(), r.getFeedback()});
+                    statusText(r.getStatus()), r.getFeedback()});
+        }
+    }
+
+    // Shows the status in the words used by the brief
+    private String statusText(ReportStatus status) {
+        switch (status) {
+            case REVISION_REQUIRED: return "Revision Required";
+            case REVIEWED: return "Reviewed";
+            default: return "Pending";
         }
     }
 }
